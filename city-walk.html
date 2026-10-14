@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Талғардағы қала серуені: қала қақпасы, Талхиз қалашығы және интерактивті карта.">
+  <title>Талғар көшелерімен — қала серуені</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="city-walk.css">
+  <script src="city-walk.js" defer></script>
+</head>
+<body>
+  <header class="walk-header container"><a href="index.html#city-route">← Басты бетке</a><a class="walk-brand" href="index.html">Талғар.</a><a href="#walk-map">Картаны көру ↗</a></header>
+  <main class="container">
+    <section class="walk-intro"><span class="eyebrow">03 / ҚАЛА · ЖЕКЕ СЕРУЕН</span><h1>Талғар<br>көшелерімен.</h1><p>Талғардың көрікті жерлерін аралап, тарихи орындарымен танысыңыз. Қала көшелерімен серуендеп, ерекше атмосферасын сезініңіз.</p><a class="button" href="#places">Орындарды таңдаңыз ↓</a></section>
+    <section id="places" aria-labelledby="places-title"><div class="walk-section-heading"><h2 id="places-title">Екі орын. Екі әсер.</h2><p>Қалаға кіреберістен көне Талхиз мұрасына дейін.</p></div>
+      <div class="walk-places">
+        <article class="walk-place"><img src="img/Талгар.jpg" alt="Талғарға кіреберістегі сәнді қақпа" width="2048" height="1365"><div class="walk-place-copy"><span class="eyebrow">01 / ҚАЛА ҚАҚПАСЫ</span><h3>Талғарға қош келдіңіз</h3><p>Қаланың атауы мен қарсы алу сөздері жазылған кіреберіс қақпасы — Талғармен танысудың алғашқы көрінісі.</p><div class="walk-place-actions"><button type="button" data-place="gate">Картадан көру</button><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Talgar+entrance+arch+Kazakhstan&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">Бағытты ашу ↗</a></div></div></article>
+        <article class="walk-place"><img src="img/talhiz.jpg" alt="Талхиз қалашығындағы тас іргетастар мен қазбалар" loading="lazy" width="4608" height="3072"><div class="walk-place-copy"><span class="eyebrow">02 / ТАРИХИ МҰРА</span><h3>Талхиз қалашығы</h3><p>Жібек жолының бойындағы ортағасырлық қаланың археологиялық мұрасы. Сақталған іргетастар көне қоныстың құрылысын таныстырады.</p><div class="walk-place-actions"><button type="button" data-place="talhiz">Картадан көру</button><a href="https://www.google.com/maps/dir/?api=1&amp;destination=43.27875,77.22333&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">Бағытты ашу ↗</a></div></div></article>
+      </div>
+    </section>
+    <section class="walk-map-section" id="walk-map" aria-labelledby="map-title"><div class="walk-section-heading"><h2 id="map-title">Картадағы Талғар.</h2><p>Орынды таңдаңыз — карта сол нүктеге ауысады.</p></div><div class="map-tabs" role="group" aria-label="Картадағы орынды таңдау"><button type="button" data-place="gate" aria-pressed="false">01 · Қала қақпасы</button><button type="button" data-place="talhiz" aria-pressed="true">02 · Талхиз</button></div><iframe id="place-map" title="Талхиз қалашығының интерактивті картасы" src="https://maps.google.com/maps?q=43.27875,77.22333&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><p id="map-caption" aria-live="polite">Талхиз қалашығы · 43.27875, 77.22333</p><a id="map-external" class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=43.27875,77.22333" target="_blank" rel="noopener noreferrer">Google Maps-та ашу ↗</a></section>
+    <section class="walk-itinerary"><span class="eyebrow">СЕРУЕН ЖОСПАРЫ</span><h2>Қала қақпасы → Талхиз.</h2><ol><li><strong>Қала қақпасы.</strong> Талғармен танысып, қала көрінісін тамашалаңыз.</li><li><strong>Қала көшелері.</strong> Картаның жаяу жүргіншілерге арналған бағытын таңдаңыз.</li><li><strong>Талхиз қалашығы.</strong> Қаланың тарихи мұрасымен танысыңыз.</li></ol><p>Бұл — серуен идеясы. Нақты қашықтық пен уақытты картадан тексеріңіз; тарихи нысанға кіру шарттарын сапар алдында анықтаңыз. Қақпа картада атауы бойынша ізделеді.</p><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Talgar+entrance+arch+Kazakhstan&amp;destination=43.27875,77.22333&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">Серуен бағытын ашу ↗</a></section>
+    <p class="walk-sources">Деректер: <a href="https://cultural.kz/slider/images/221-en.pdf" target="_blank" rel="noopener noreferrer">Талхиз орналасуы</a> · <a href="https://whc.unesco.org/en/list/1442/" target="_blank" rel="noopener noreferrer">UNESCO</a>. Талхиз фотосуреті: <a href="https://commons.wikimedia.org/wiki/File:Talgar_Ancient_City.JPG" target="_blank" rel="noopener noreferrer">Yakov Fedorov</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, көрсету кезінде кадрланған.</p>
+  </main>
+  <footer><div class="container footer-top"><a class="brand" href="index.html">Талғар.</a><a href="index.html#city-route">← Басты бетке оралу</a></div></footer>
+</body>
+</html>

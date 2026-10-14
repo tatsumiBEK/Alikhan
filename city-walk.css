@@ -1,0 +1,30 @@
+.walk-header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:28px;border-bottom:1px solid var(--line);font-size:13px}.walk-brand{font-size:26px;letter-spacing:-1px}.walk-intro{padding:72px 0}.walk-intro h1{font-size:clamp(44px,7vw,84px);margin:24px 0;letter-spacing:-.04em;line-height:1.07}.walk-intro>p{max-width:640px;font-size:19px;color:var(--muted);margin-bottom:28px}.walk-section-heading{margin-bottom:32px}.walk-section-heading h2{margin:0 0 16px}.walk-section-heading p{color:var(--muted);font-size:15px}.walk-places{display:grid;grid-template-columns:1fr 1fr;gap:24px}.walk-place{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}.walk-place>img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.walk-place-copy{padding:28px}.walk-place h3{font-size:28px;margin:16px 0}.walk-place p{font-size:16px;line-height:1.7;color:var(--muted)}.walk-place-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:14px}.walk-place-actions button,.map-tabs button{border:1px solid var(--line);border-radius:8px;padding:11px 16px;background:transparent;color:var(--ink);cursor:pointer;font:inherit}.walk-place-actions a:hover,.walk-header a:hover{text-decoration:underline;text-underline-offset:4px}.walk-map-section{padding:80px 0}.map-tabs{display:flex;gap:12px;margin-bottom:20px;font-size:14px}.map-tabs button[aria-pressed=true]{background:var(--primary);border-color:var(--primary);color:#fff}.walk-map-section iframe{width:100%;height:440px;border:1px solid var(--line);border-radius:16px;background:#e3e3e2}.walk-map-section>p{font-size:13px;margin:12px 0;color:var(--muted)}.walk-map-section .text-link{color:var(--ink)}.walk-itinerary{border-top:1px solid var(--line);padding:48px 0}.walk-itinerary ol{padding-left:22px;max-width:760px;margin-top:30px}.walk-itinerary li{padding:10px 0;line-height:1.7;font-size:17px}.walk-itinerary>p{max-width:760px;font-size:14px;color:var(--muted);margin-bottom:26px}.walk-sources{font-size:11px;line-height:1.8;color:var(--muted);max-width:850px;padding-bottom:40px}.walk-sources a{text-decoration:underline;text-underline-offset:3px}@media(max-width:800px){.walk-header{font-size:11px;flex-wrap:wrap}.walk-intro{padding:48px 0}.walk-intro>p{font-size:17px}.walk-places{grid-template-columns:1fr}.walk-place>img{object-fit:contain}.walk-place-copy{padding:22px}.walk-map-section{padding:56px 0}.walk-map-section iframe{height:340px}.map-tabs{flex-wrap:wrap}.walk-itinerary h2{font-size:32px}.walk-itinerary li{font-size:16px}}
+
+/* Единый интерактивный маршрут. */
+.interactive-route .walk-section-heading h2{margin-top:18px}
+.route-map-layout{display:grid;grid-template-columns:minmax(260px,.75fr) minmax(0,1.5fr);gap:36px;align-items:start}
+.route-timeline{list-style:none;padding:0;margin:0 0 24px;position:relative}
+.route-timeline:before{content:"";position:absolute;left:27px;top:30px;bottom:45px;width:1px;background:var(--line)}
+.route-timeline li{position:relative;margin-bottom:12px}
+.route-timeline button{display:flex;align-items:flex-start;gap:16px;width:100%;padding:14px 10px;border:1px solid transparent;border-radius:12px;background:transparent;text-align:left;color:var(--ink);cursor:pointer;font:inherit;transition:background .2s,border-color .2s}
+.stop-number{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--canvas);font-size:11px;position:relative}
+.route-timeline strong{font-weight:540;font-size:18px;display:block;margin:3px 0 8px}
+.route-timeline small{display:block;font-size:13px;line-height:1.6;color:var(--muted)}
+.route-timeline button[aria-pressed=true]{background:#185a9108;border-color:#185a9130}
+.route-timeline button[aria-pressed=true] .stop-number{background:var(--primary);border-color:var(--primary);color:#fff}
+.route-timeline button:hover{border-color:var(--primary)}
+.route-show-map{border:0;cursor:pointer}
+.route-location-note{font-size:12px;line-height:1.7;color:var(--muted);margin:18px 0 0}
+.interactive-route .route-map-view iframe{display:block;height:470px}
+.route-map-view>p{font-size:13px;line-height:1.6;color:var(--muted);margin:14px 0 10px}
+.route-map-view .text-link{color:var(--ink)}
+.travel-guide.beside-map:not(.is-final){right:auto;left:12px;width:110px}
+.travel-guide.beside-map:not(.is-final) .travel-guide-character{width:100px;height:110px}
+.travel-guide.beside-map:not(.is-final) .travel-guide-character img{width:180px;height:110px}
+@media(min-width:801px){body:has(.travel-guide.beside-map) .interactive-route{padding-left:44px}}
+@media(max-width:800px){.route-map-layout{grid-template-columns:1fr;gap:28px}.interactive-route .route-map-view iframe{height:360px}.travel-guide.beside-map:not(.is-final){display:none}.route-timeline strong{font-size:18px}.interactive-route .walk-section-heading h2{font-size:36px}}
+@media(prefers-reduced-motion:reduce){.route-timeline button{transition:none}}
+
+/* Остановки без нумерации: небольшие точки на линии. */
+.route-timeline .stop-number{flex-basis:12px;width:12px;height:12px;margin:10px 11px 0;border-radius:50%}
+.route-timeline:before{left:27px;top:24px;bottom:56px}
